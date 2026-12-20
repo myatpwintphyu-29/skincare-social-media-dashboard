@@ -3,9 +3,8 @@
 A one-page dashboard of the findings from my MSc dissertation (Management and Business Analytics, Oxford Brookes University, 2026). It looks at how four social media marketing tactics relate to UK consumers' purchase intention towards skincare brands.
  
 **Live dashboard:** `<GitHub Pages link>`
-**Analysis notebook:** `<Google Colab link>`
- 
-![Dashboard preview](images/dashboard.png)
+
+![Dashboard preview](dashboard.png)
  
 ## The business question
  
