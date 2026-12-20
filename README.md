@@ -47,6 +47,6 @@ The study used a non-probability convenience sample of 98 respondents and a cros
  
 ## Author
  
-Myat Pwint Phyu, MSc Management and Business Analytics. Based in Leeds, UK.
-LinkedIn: `<your LinkedIn link>`
+Myat Pwint Phyu, MSc Management and Business Analytics. Based in the UK.
+LinkedIn: `<https://www.linkedin.com/in/myat-pwint-phyu-67b587284/>`
  
