@@ -2,7 +2,7 @@
  
 A one-page dashboard of the findings from my MSc dissertation (Management and Business Analytics, Oxford Brookes University, 2026). It looks at how four social media marketing tactics relate to UK consumers' purchase intention towards skincare brands.
  
-**Live dashboard:** `<[GitHub Pages link](https://myatpwintphyu-29.github.io/skincare-social-media-dashboard/)>`
+**Live dashboard:** `https://myatpwintphyu-29.github.io/skincare-social-media-dashboard/`
 
 ![Dashboard preview](dashboard.png)
  
